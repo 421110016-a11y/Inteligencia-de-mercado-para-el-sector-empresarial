@@ -29,6 +29,4 @@
 |----------|--------------------------|
 | 56% de los negocios son microempresas (0-5 empleados) | Mercado objetivo para productos B2B de bajo costo |
 | Las inmobiliarias se concentran en avenidas principales | Estrategia de ubicación para este sector |
-| El sector de salones de eventos creció 35% en 2 años | Oportunidad de inversión en servicios complementarios |
-
-## 📁 Estructura del proyecto
+| El sector de salones de eventos creció 35% en 2 años | Oportunidad de inversión en servicios complementarios proyecto
